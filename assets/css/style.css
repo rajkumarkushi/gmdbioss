@@ -263,6 +263,7 @@ body {
 /* ===== FULL WIDTH IMAGE SECTION ===== */
 .full-img-section {
     background: #ffffff;
+    padding-bottom: 50px;
 }
 
 .full-img-wrapper {
@@ -283,7 +284,7 @@ body {
 .text-content-section {
     background: #ffffff;
     padding-top: 30px;
-    padding-bottom: 50px;
+    padding-bottom: 260px;
 }
 
 .text-content-section p {
@@ -299,6 +300,10 @@ body {
         border-radius: 16px;
     }
 
+    .text-content-section {
+        padding-bottom: 210px;
+    }
+
     .text-content-section p {
         font-size: 1rem;
     }
@@ -309,14 +314,29 @@ body {
     background: #d9f5ff;
     /* light blue from screenshot */
     position: relative;
+    margin-top: 40px;
+    padding-top: 90px;
     padding-bottom: 60px;
+    overflow: visible;
 }
 
 /* Top Wave */
+.offer-wave {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    line-height: 0;
+    pointer-events: none;
+    transform: translateY(-40%);
+}
+
 .offer-wave img {
     width: 100%;
-    margin-top: -10px;
+    max-width: none;
     display: block;
+    transform: none;
 }
 
 /* Background fish illustration */
@@ -324,14 +344,15 @@ body {
     content: "";
     position: absolute;
     left: 0;
-    bottom: -20px;
+    bottom: 80px;
     width: 480px;
     height: 480px;
-    background: url("/uploads/2025/02/fish_i.png") no-repeat;
+    background: url("/uploads/2025/02/fish_hd.png") no-repeat;
     background-size: contain;
     opacity: 0.35;
     pointer-events: none;
     z-index: 0;
+    transform: none;
 }
 
 /* Title */
@@ -381,6 +402,18 @@ body {
 }
 
 /* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .offer-section::before {
+        width: 330px;
+        height: 330px;
+        left: auto;
+        right: -40px;
+        bottom: auto;
+        top: 200px;
+        opacity: 0.3;
+    }
+}
+
 @media (max-width: 768px) {
     .offer-title {
         font-size: 2rem;
@@ -388,10 +421,13 @@ body {
     }
 
     .offer-section::before {
-        width: 330px;
-        height: 330px;
-        bottom: -10px;
-        opacity: 0.25;
+        width: 280px;
+        height: 280px;
+        left: auto;
+        right: -20px;
+        bottom: auto;
+        top: 180px;
+        opacity: 0.3;
     }
 
     .offer-text {
@@ -404,6 +440,19 @@ body {
     }
 }
 
+@media (max-width: 576px) {
+    .offer-section::before {
+        width: 260px;
+        height: 260px;
+        left: 50%;
+        transform: translateX(-50%);
+        right: auto;
+        bottom: auto;
+        top: 160px;
+        opacity: 0.3;
+    }
+}
+
 /* ===== FOOTER SECTION ===== */
 .footer-section {
     position: relative;
@@ -411,6 +460,18 @@ body {
     overflow: hidden;
     z-index: 5;
     /* FIXED */
+}
+
+.footer-wave-top {
+    position: relative;
+    z-index: 12;
+    line-height: 0;
+    pointer-events: none;
+}
+
+.footer-wave-top img {
+    width: 100%;
+    display: block;
 }
 
 /* Correct Wave shape */
