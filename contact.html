@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - GMD Bio Solutions</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+
+
+/* make the row behave so columns align top and can be adjusted */
+.contact-row {
+  align-items: flex-start; /* ensures both columns start at top */
+}
+
+/* HERO title spacing */
+.contact-hero {
+  padding-top: 40px;
+  padding-bottom: 20px;
+}
+.contact-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 28px;
+}
+
+/* LEFT FORM - occupy full column height so both columns match visually */
+.col-lg-6 > .contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+}
+
+/* form fields */
+.contact-form input,
+.contact-form textarea {
+  border-radius: 8px;
+  padding: 12px;
+  border: 2px solid #eee;
+  box-shadow: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #cfeeff;
+  outline: none;
+  box-shadow: 0 6px 18px rgba(31,137,212,0.08);
+}
+
+.contact-form textarea {
+  min-height: 200px;
+  resize: vertical;
+}
+
+/* Send button aligned left and visually consistent */
+.contact-submit-btn {
+  background: #000;
+  color: #fff;
+  width: 120px;
+  border-radius: 6px;
+  padding: 10px 15px;
+  border: none;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* RIGHT SIDE CARDS - moved up so top aligns with form */
+.contact-right-wrapper {
+    padding-left: 30px;
+    margin-top: -40px;  /* <-- moves cards UP (increase this value if needed) */
+}
+
+/* Card visual style to match your screenshots */
+.contact-card {
+  background: #ffffff;
+  padding: 44px 28px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(6,36,79,0.10); /* slightly darker drop */
+  margin-bottom: 28px;
+  border: 1px solid rgba(0,0,0,0.06);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+/* subtle hover lift */
+.contact-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(6,36,79,0.12);
+    border-color: #cfeeff;
+
+}
+
+/* icon circle */
+.contact-card i {
+  display: inline-block;
+  width: 92px;
+  height: 92px;
+  line-height: 92px;
+  border-radius: 50%;
+  background: rgba(31,137,212,0.06);
+  color: #1f89d4;
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+/* headings & text */
+.contact-card h5 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.contact-card p {
+  font-size: 1.05rem;
+  color: #666;
+  margin: 0;
+}
+
+/* Make sure cards do not overshoot on tall screens */
+.contact-right-wrapper .contact-card:last-child {
+  margin-bottom: 0;
+}
+
+/* ===== Responsive tweaks ===== */
+@media (max-width: 991px) {
+  .contact-right-wrapper { padding-left: 0; margin-top: 20px; }
+  .contact-card { padding: 28px 18px; }
+  .contact-form textarea { min-height: 160px; }
+  .contact-title { font-size: 2.4rem; text-align: left; }
+}
+
+@media (max-width: 576px) {
+  .contact-title { text-align: center; font-size: 2.1rem; }
+  .col-lg-6 > .contact-form { height: auto; }
+  .contact-right-wrapper { margin-top: 24px; }
+}
+
+
+    </style>
+
+</head>
+<body>
+
+    <!-- ======= TOP BAR ======= -->
+    <div class="topbar text-white">
+        <div class="container d-flex align-items-center justify-content-between py-2">
+            <div class="small">
+                <a href="tel:+918247711842" class="text-white text-decoration-none me-3">
+                    <i class="fa-solid fa-phone me-1"></i> +91 82477 11842
+                </a>
+                <a href="mailto:gmdbioss@gmail.com" class="text-white text-decoration-none">
+                    <i class="fa-solid fa-envelope me-1"></i> gmdbioss@gmail.com
+                </a>
+            </div>
+
+            <div class="d-none d-md-flex gap-3">
+                <a href="#" class="text-white"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="text-white"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-white"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="text-white"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======= NAVBAR ======= -->
+    <nav class="navbar navbar-expand-lg bg-white ">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="./uploads/2025/02/logo-3.png" class="logo-img" alt="logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav align-items-lg-center gap-lg-3">
+                    <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Products</a>
+                        <div class="dropdown-menu mega-menu shadow">
+                            <div class="mega-column">
+                                <a class="dropdown-item" href="#">ANTIOXIDANTS, IMMUNO MODULATOR, TOXIN BINDER, MOULTING CYCLE REGULATOR</a>
+                                <a class="dropdown-item" href="#">CYST OFF</a>
+                                <a class="dropdown-item" href="#">GROWTH PROMOTER GEL</a>
+                                <a class="dropdown-item" href="#">HEPTO. BOOST</a>
+                            </div>
+                            <div class="mega-column">
+                                <a class="dropdown-item" href="#">IMMUNO &amp; GROWTH BOOSTER</a>
+                                <a class="dropdown-item" href="#">SANITIZER &amp; DISINFECTANT</a>
+                                <a class="dropdown-item" href="#">SLUDGE BREAKER, H<sub>2</sub>S, AMMONIA &amp; NITRITE CONTROLLER</a>
+                            </div>
+                            <div class="mega-column">
+                                <a class="dropdown-item" href="#">Soil Probiotic Granules</a>
+                                <a class="dropdown-item" href="#">VITAMIN C &amp; E</a>
+                                <a class="dropdown-item" href="#">ZEOLITE GRANULES</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link active" href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- ======= CONTACT HERO ======= -->
+    <section class="contact-hero container mt-5">
+        <h1 class="contact-title">Fill The Form Below</h1>
+    </section>
+
+    <!-- ======= CONTACT SECTION ======= -->
+    <section class="container mt-4 mb-5">
+<div class="row align-items-start contact-row">
+
+            <!-- LEFT FORM -->
+            <div class="col-lg-6">
+                <form class="contact-form">
+
+                    <label class="fw-bold mb-1">Full Name</label>
+                    <input type="text" class="form-control mb-3">
+
+                    <label class="fw-bold mb-1">Phone Number</label>
+                    <input type="text" class="form-control mb-3">
+
+                    <label class="fw-bold mb-1">Email ID</label>
+                    <input type="email" class="form-control mb-3">
+
+                    <label class="fw-bold mb-1">Message Here</label>
+                    <textarea class="form-control mb-3"></textarea>
+
+                    <button class="contact-submit-btn">Send</button>
+                </form>
+            </div>
+
+            <!-- RIGHT CONTACT CARDS -->
+           <div class="col-lg-6 contact-right-wrapper">
+
+    <div class="contact-card">
+        <i class="fa-solid fa-phone"></i>
+        <h5>Call Us</h5>
+        <p>+91 82477 11842</p>
+    </div>
+
+    <div class="contact-card">
+        <i class="fa-solid fa-envelope"></i>
+        <h5>Email Us</h5>
+        <p>gmdbioss@gmail.com</p>
+    </div>
+
+    <div class="contact-card">
+        <i class="fa-solid fa-location-dot"></i>
+        <h5>Visit Us</h5>
+        <p>Bangalore</p>
+    </div>
+
+</div>
+
+            </div>
+
+        </div>
+    </section>
+
+      <!-- ===== FOOTER START ===== -->
+    <footer class="footer-section position-relative"> <!-- Correct Footer Wave -->
+        <div class="footer-wave"> <img src="uploads/2024/11/wave_9_footer-1-2.png" alt="footer wave"> </div>
+        <div class="footer-main">
+            <div class="container py-5">
+                <div class="row"> <!-- LEFT -->
+                    <div class="col-lg-4 mb-4"> <img src="uploads/2025/02/logo-3.png" alt="logo"
+                            class="footer-logo mb-3">
+                        <p class="footer-text"> Behind the word mountains, far from the<br> countries Vokalia and
+                            Consonantia, there </p>
+                        <div class="footer-social mt-4"> <a href="#" class="footer-icon"><i
+                                    class="fa-brands fa-whatsapp"></i></a> <a href="#" class="footer-icon"><i
+                                    class="fa-brands fa-instagram"></i></a> </div>
+                    </div> <!-- MIDDLE -->
+                    <div class="col-lg-4 mb-4">
+                        <h4 class="footer-title">Our Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div> <!-- RIGHT -->
+                    <div class="col-lg-4 mb-4">
+                        <h4 class="footer-title">Contact Details</h4>
+                        <ul class="footer-contact">
+                            <li><i class="fa-solid fa-phone"></i> +91 82477 11842</li>
+                            <li><i class="fa-solid fa-envelope"></i> gmdbioss@gmail.com</li>
+                            <li><i class="fa-solid fa-location-dot"></i> Banglore</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+            <p class="m-0">Copyright 2025 GMB Bio Solutions, All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ===== FOOTER END ===== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

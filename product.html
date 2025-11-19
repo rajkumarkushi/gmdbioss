@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{product_title}}</title>
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR (same as homepage) -->
+  <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="./uploads/2025/02/logo-3.png" class="logo-img" alt="logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav align-items-lg-center gap-lg-3">
+                  <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Products</a>
+    <div class="dropdown-menu mega-menu shadow">
+      <div class="mega-column">
+        <a class="dropdown-item" href="#">ANTIOXIDANTS, IMMUNO MODULATOR, TOXIN BINDER, MOULTING CYCLE REGULATOR</a>
+        <a class="dropdown-item" href="#">CYST OFF</a>
+        <a class="dropdown-item" href="#">GROWTH PROMOTER GEL</a>
+        <a class="dropdown-item" href="#">HEPTO. BOOST</a>
+      </div>
+      <div class="mega-column">
+        <a class="dropdown-item" href="#">IMMUNO &amp; GROWTH BOOSTER</a>
+        <a class="dropdown-item" href="#">SANITIZER &amp; DISINFECTANT</a>
+        <a class="dropdown-item" href="#">SLUDGE BREAKER, H<sub>2</sub>S, AMMONIA &amp; NITRITE CONTROLLER</a>
+      </div>
+      <div class="mega-column">
+        <a class="dropdown-item" href="#">Soil Probiotic Granules</a>
+        <a class="dropdown-item" href="#">VITAMIN C &amp; E</a>
+        <a class="dropdown-item" href="#">ZEOLITE GRANULES</a>
+      </div>
+    </div>
+</li>
+
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+   
+
+
+  <!-- HERO SECTION — Dynamic -->
+  <section class="product-hero position-relative text-white">
+      <img src="{{product_hero_image}}" class="hero-bg" alt="product banner">
+
+      <div class="container position-relative">
+          <h1 class="product-title">
+            {{product_title}}
+          </h1>
+          <p class="product-subtitle">
+            {{product_subtitle}}
+          </p>
+      </div>
+
+      <div class="hero-wave">
+        <img src="uploads/2024/11/wave_17-1.png" alt="wave" />
+      </div>
+  </section>
+
+
+  <!-- PRODUCT DETAILS CONTENT -->
+  <section class="product-content section-padding">
+      <div class="container">
+          <div class="row align-items-start">
+
+              <div class="col-lg-5 text-center">
+                  <img src="{{product_big_image}}" class="product-main-img">
+              </div>
+
+              <div class="col-lg-7">
+                  <h2 class="section-title">{{product_title}}</h2>
+
+                  <div class="product-description">
+                      {{product_description_html}}
+                  </div>
+              </div>
+
+          </div>
+      </div>
+  </section>
+
+
+   <!-- ===== OFFER SECTION ===== -->
+    <section class="offer-section position-relative"> <!-- Top Wave -->
+        <div class="offer-wave"> <img src="uploads/2024/11/wave_258-2.png" alt="wave" class="w-100"> </div>
+        <div class="container py-5 position-relative">
+            <div class="row align-items-center"> <!-- LEFT CONTENT -->
+                <div class="col-lg-6">
+                    <h2 class="offer-title"> We offer Unique and<br> Advanced Aquaculture<br> Products </h2>
+                    <p class="offer-text mt-3"> we bring you <strong>unique and advanced aquaculture products</strong>
+                        designed to enhance productivity, sustainability, and efficiency. Our innovative solutions
+                        empower fish and shrimp farmers with cutting-edge technology, improving water quality,
+                        optimizing feed utilization, and ensuring healthier aquatic life. </p> <a href="#"
+                        class="btn btn-primary offer-btn mt-4">Book Now</a>
+                </div> <!-- RIGHT IMAGE -->
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                    <div class="offer-img-wrapper"> <img src="uploads/2025/02/Blog-3-16-1024x683.jpg"
+                            class="offer-main-img" alt="Aquaculture"> </div>
+                </div>
+            </div>
+        </div>
+    </section> <!-- ===== FOOTER START ===== -->
+    <footer class="footer-section position-relative"> <!-- Correct Footer Wave -->
+        <div class="footer-wave"> <img src="uploads/2024/11/wave_9_footer-1-2.png" alt="footer wave"> </div>
+        <div class="footer-main">
+            <div class="container py-5">
+                <div class="row"> <!-- LEFT -->
+                    <div class="col-lg-4 mb-4"> <img src="uploads/2025/02/logo-3.png" alt="logo"
+                            class="footer-logo mb-3">
+                        <p class="footer-text"> Behind the word mountains, far from the<br> countries Vokalia and
+                            Consonantia, there </p>
+                        <div class="footer-social mt-4"> <a href="#" class="footer-icon"><i
+                                    class="fa-brands fa-whatsapp"></i></a> <a href="#" class="footer-icon"><i
+                                    class="fa-brands fa-instagram"></i></a> </div>
+                    </div> <!-- MIDDLE -->
+                    <div class="col-lg-4 mb-4">
+                        <h4 class="footer-title">Our Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div> <!-- RIGHT -->
+                    <div class="col-lg-4 mb-4">
+                        <h4 class="footer-title">Contact Details</h4>
+                        <ul class="footer-contact">
+                            <li><i class="fa-solid fa-phone"></i> +91 82477 11842</li>
+                            <li><i class="fa-solid fa-envelope"></i> gmdbioss@gmail.com</li>
+                            <li><i class="fa-solid fa-location-dot"></i> Banglore</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+            <p class="m-0">Copyright 2025 GMB Bio Solutions, All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ===== FOOTER END ===== -->
+
+  </footer>
+
+
+</body>
+</html>
